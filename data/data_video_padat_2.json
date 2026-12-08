@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "video_source": "video/video_padat_2.mp4",
+    "avg_confidence": 0.43,
+    "low_confidence_warning": false
+  },
+  "summary": {
+    "avg_stix": 41,
+    "max_stix": 100,
+    "total_tracked_roi": 64
+  },
+  "time_series": [
+    {
+      "second": 1,
+      "stix": 30,
+      "idle_count": 0,
+      "roi_vehicles": 5
+    },
+    {
+      "second": 2,
+      "stix": 30,
+      "idle_count": 0,
+      "roi_vehicles": 5
+    },
+    {
+      "second": 3,
+      "stix": 24,
+      "idle_count": 0,
+      "roi_vehicles": 4
+    },
+    {
+      "second": 4,
+      "stix": 68,
+      "idle_count": 2,
+      "roi_vehicles": 4
+    },
+    {
+      "second": 5,
+      "stix": 68,
+      "idle_count": 2,
+      "roi_vehicles": 4
+    },
+    {
+      "second": 6,
+      "stix": 96,
+      "idle_count": 3,
+      "roi_vehicles": 5
+    },
+    {
+      "second": 7,
+      "stix": 68,
+      "idle_count": 2,
+      "roi_vehicles": 4
+    },
+    {
+      "second": 8,
+      "stix": 74,
+      "idle_count": 2,
+      "roi_vehicles": 5
+    },
+    {
+      "second": 9,
+      "stix": 68,
+      "idle_count": 2,
+      "roi_vehicles": 4
+    },
+    {
+      "second": 10,
+      "stix": 100,
+      "idle_count": 3,
+      "roi_vehicles": 6
+    },
+    {
+      "second": 11,
+      "stix": 100,
+      "idle_count": 4,
+      "roi_vehicles": 5
+    },
+    {
+      "second": 12,
+      "stix": 62,
+      "idle_count": 2,
+      "roi_vehicles": 3
+    },
+    {
+      "second": 13,
+      "stix": 90,
+      "idle_count": 3,
+      "roi_vehicles": 4
+    },
+    {
+      "second": 14,
+      "stix": 90,
+      "idle_count": 3,
+      "roi_vehicles": 4
+    },
+    {
+      "second": 15,
+      "stix": 62,
+      "idle_count": 2,
+      "roi_vehicles": 3
+    },
+    {
+      "second": 16,
+      "stix": 96,
+      "idle_count": 3,
+      "roi_vehicles": 5
+    },
+    {
+      "second": 17,
+      "stix": 62,
+      "idle_count": 2,
+      "roi_vehicles": 3
+    },
+    {
+      "second": 18,
+      "stix": 34,
+      "idle_count": 1,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 19,
+      "stix": 34,
+      "idle_count": 1,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 20,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 21,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 22,
+      "stix": 18,
+      "idle_count": 0,
+      "roi_vehicles": 3
+    },
+    {
+      "second": 23,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 24,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 25,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 26,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 27,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 28,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 29,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 30,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 31,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 32,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "metadata": {
+    "video_source": "video/video_moderat_2.mp4",
+    "avg_confidence": 0.45,
+    "low_confidence_warning": false
+  },
+  "summary": {
+    "avg_stix": 5,
+    "max_stix": 28,
+    "total_tracked_roi": 84
+  },
+  "time_series": [
+    {
+      "second": 1,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 2,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 3,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 4,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 5,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 6,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 7,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 8,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 9,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 10,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 11,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 12,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 13,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 14,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 15,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 16,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 17,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 18,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 19,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 20,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 21,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 22,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 23,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 24,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 25,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 26,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 27,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 28,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 29,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 30,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 31,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 32,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 33,
+      "stix": 28,
+      "idle_count": 1,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 34,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 35,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 36,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 37,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 38,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 39,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 40,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 41,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 42,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 43,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 44,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 45,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 46,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 47,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 48,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 49,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 50,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 51,
+      "stix": 12,
+      "idle_count": 0,
+      "roi_vehicles": 2
+    },
+    {
+      "second": 52,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 53,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 54,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 55,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 56,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 57,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 58,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 59,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 60,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    },
+    {
+      "second": 61,
+      "stix": 0,
+      "idle_count": 0,
+      "roi_vehicles": 0
+    },
+    {
+      "second": 62,
+      "stix": 6,
+      "idle_count": 0,
+      "roi_vehicles": 1
+    }
+  ]
+}
